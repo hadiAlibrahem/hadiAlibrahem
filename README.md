@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Hadi Al-Ibrahim
 
-<!--
-**hadiAlibrahem/hadiAlibrahem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bachelor of Science in Electrical Engineering and Information Technology
+(Specialization: Technical Informatics)
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Motivated graduate with a strong interest in Software Development and IT Systems
+- Experience with Java, Flutter, Arduino and IoT projects
+- Passionate about programming and problem solving
+- Currently looking for an Ausbildung in Germany
+
+## Technical Skills
+
+- Java
+- Flutter
+- Dart
+- Arduino
+- SQL
+- Git
+- Linux
+
+## Projects
+
+- Hotel Reservation Mobile App (Flutter)
+- Smart Garage System (Arduino)
+- Java Desktop Applications
+
+## Contact
+
+📧 hadialibrahem48@gmail.com
+
+📍 Velburg, Germany
